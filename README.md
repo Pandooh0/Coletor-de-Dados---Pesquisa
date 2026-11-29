@@ -21,4 +21,4 @@ Os dados brutos **não** estão neste repositório, pois vêm de jovens, inclusi
 1 ponto: realiza a tarefa sem ajuda ou dificuldade. 0,5 ponto: realiza com alguma dificuldade, realiza parte das ações ou precisa de algumas orientações. 0 ponto: precisa de ajuda, tem dificuldade acentuada, nunca tentou ou não sabe. A soma é convertida para a escala de 0 a 100. No item sobre criar uma pasta não havia opção intermediária.
 
 ## Uso de inteligência artificial
-O script e parte do texto do artigo foram elaborados com apoio de inteligência artificial (Claude, da Anthropic), conforme declarado no artigo. Os autores são responsáveis pelo conteúdo.
+O script foi elaborado com apoio de inteligência artificial (Claude, da Anthropic), conforme declarado no artigo. Os autores são responsáveis pelo conteúdo.
